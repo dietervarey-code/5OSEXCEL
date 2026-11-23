@@ -170,7 +170,7 @@ ALGEMEEN = EXCEL | {
     'februari', 'gevonden', 'porties',
     'januari', 'jaar', 'klas', 'maand', 'naslag', 'november', 'oktober',
     'onbekend', 'punten', 'resultaat', 'roman', 'september', 'soort', 'strip',
-    'verbouwing', 'verschil',
+    'verbouwing', 'verschil', 'vragen',
 }
 # Deze lijst groeit mee met het aantal bundels: hoe meer datasets er zijn, hoe
 # vaker een gewoon Nederlands woord toevallig ook een kolomtitel is. Zet er

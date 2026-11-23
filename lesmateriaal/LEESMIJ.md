@@ -24,6 +24,7 @@ en `controleer.py` faalt zodra opdracht, startbestand en sleutel uit elkaar lope
 | `excel-festival-datums/` | **datumfuncties**: de planning van hetzelfde festival, dan tabel + tijdlijn | idem, de zusterbundel | 50 min |
 | `word-samenvoegen/` | **Word én Excel**: brieven en etiketten uit één lijst, in vijf stappen | na de festivalbundels | 6 lesuren |
 | `word-samenvoegen-opmaak/` | **alleen Word**: vier soorten samenvoegen (etiketten, enveloppen, brief, lijst) én de lay-out | na `word-samenvoegen` | 5 lesuren |
+| `powerpoint-quiz/` | **PowerPoint én Excel**: een quizshow met knoppen bouwen, en een scorebord dat rekent | als afsluiter van het trimester | 3 lesuren |
 | `moordzaak/` | detectivespel met Excel én papieren verhaallijn | hele klas, als spel | 50 min |
 
 ## Welke bundel hoort bij welke
@@ -118,19 +119,32 @@ en `controleer.py` faalt zodra opdracht, startbestand en sleutel uit elkaar lope
   er al, zodat ze niet hoeven te typen, maar er zit geen enkele tabstop,
   lettergrootte of uitlijning in. De lay-out is de oefening. `controleer.py`
   valt erover zodra er per ongeluk opmaak in een model staat.
+- **`powerpoint-quiz` is de afsluiter**, en de enige bundel met
+  PowerPoint erin. Ze bouwen een quizshow waarin alleen de knoppen werken:
+  juist antwoord, door naar de volgende vraag; fout, terug naar waar je was.
+  Daarna een scorebord in Excel met `RANG.GELIJK` en het dollarteken.
+- **De zes quizvragen gaan over de leerstof van dit trimester** — VERT.ZOEKEN,
+  etiketten, opmaak versus inhoud, draaitabellen, tabstops en slicers. Wie de
+  quiz bouwt, leest elke vraag drie keer: bij het bedraden, bij het testen,
+  en als zijn buur hem speelt. Het is een herhalingsles die niet naar een
+  herhalingsles ruikt.
+- **Het idee van die bundel past in één zin**: omdat een knop met *Laatst
+  bekeken dia* niet weet waar hij naartoe gaat, volstaat één fout-dia voor
+  alle zes de vragen. Daarnaast staat de gewoonste valkuil van PowerPoint:
+  zonder de muisklik uit te zetten, is elke quiz in twee klikken uitgespeeld.
 - **`moordzaak`** is een spel, geen oefening op functies. Het kan op elk moment.
 
 ## Alles opnieuw bouwen
 
 ```bash
-pip install openpyxl python-docx pillow
+pip install openpyxl python-docx python-pptx pillow
 for d in excel-basis excel-herhaling excel-herhaling-2 excel-uitdaging \
          excel-toets excel-slimste-mens excel-detective excel-draaitabel \
          excel-ottomaans excel-streaming excel-draaitabellen \
          excel-grafieken excel-minecraft-draaitabellen \
          excel-minecraft-grafieken excel-festival-tekst \
          excel-festival-datums word-samenvoegen \
-         word-samenvoegen-opmaak moordzaak; do
+         word-samenvoegen-opmaak powerpoint-quiz moordzaak; do
   (cd $d && for f in antwoorden.py maak-*.py controleer.py; do
      [ -f "$f" ] && python3 "$f" > /dev/null || true; done && echo "$d ok")
 done
