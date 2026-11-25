@@ -25,6 +25,7 @@ en `controleer.py` faalt zodra opdracht, startbestand en sleutel uit elkaar lope
 | `word-samenvoegen/` | **Word én Excel**: brieven en etiketten uit één lijst, in vijf stappen | na de festivalbundels | 6 lesuren |
 | `word-samenvoegen-opmaak/` | **alleen Word**: vier soorten samenvoegen (etiketten, enveloppen, brief, lijst) én de lay-out | na `word-samenvoegen` | 5 lesuren |
 | `powerpoint-quiz/` | **PowerPoint én Excel**: een quizshow met knoppen bouwen, en een scorebord dat rekent | als afsluiter van het trimester | 3 lesuren |
+| `bom-ontmanteling/` | **escaperoom**: zes Excel-dossiers geven een code, en een webpagina met een aflopende klok | als het eens spannend mag zijn | 1 lesuur |
 | `moordzaak/` | detectivespel met Excel én papieren verhaallijn | hele klas, als spel | 50 min |
 
 ## Welke bundel hoort bij welke
@@ -132,6 +133,17 @@ en `controleer.py` faalt zodra opdracht, startbestand en sleutel uit elkaar lope
   bekeken dia* niet weet waar hij naartoe gaat, volstaat één fout-dia voor
   alle zes de vragen. Daarnaast staat de gewoonste valkuil van PowerPoint:
   zonder de muisklik uit te zetten, is elke quiz in twee klikken uitgespeeld.
+- **`bom-ontmanteling` is de escaperoom.** Zes dossiers van elk zes à zeven
+  minuten, elk goed voor één cijfer van een code. Die code tikken ze in op
+  `bom.html`, een pagina met een aflopende klok, spanningsmuziek en een
+  explosie bij een foute code. Alle zes de functies zijn herhaling — er zit
+  met opzet niets nieuws in, want wie moet leren terwijl de klok loopt, leert
+  niets.
+- **Elk dossier straft slordig lezen af.** Eén verkeerd afgelezen rij geeft
+  altijd een ANDER cijfer: een meting vlak onder de grens, een lijst die niet
+  alfabetisch staat, de gezochte melding niet bovenaan, een periode met een
+  weekend erin, en een winnende zone die noch de meeste ritten noch de
+  zwaarste rit heeft. `controleer.py` bewaakt die vijf eigenschappen.
 - **`moordzaak`** is een spel, geen oefening op functies. Het kan op elk moment.
 
 ## Alles opnieuw bouwen
@@ -144,7 +156,8 @@ for d in excel-basis excel-herhaling excel-herhaling-2 excel-uitdaging \
          excel-grafieken excel-minecraft-draaitabellen \
          excel-minecraft-grafieken excel-festival-tekst \
          excel-festival-datums word-samenvoegen \
-         word-samenvoegen-opmaak powerpoint-quiz moordzaak; do
+         word-samenvoegen-opmaak powerpoint-quiz \
+         bom-ontmanteling moordzaak; do
   (cd $d && for f in antwoorden.py maak-*.py controleer.py; do
      [ -f "$f" ] && python3 "$f" > /dev/null || true; done && echo "$d ok")
 done
