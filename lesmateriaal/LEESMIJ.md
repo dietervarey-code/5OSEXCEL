@@ -26,6 +26,7 @@ en `controleer.py` faalt zodra opdracht, startbestand en sleutel uit elkaar lope
 | `word-samenvoegen-opmaak/` | **alleen Word**: vier soorten samenvoegen (etiketten, enveloppen, brief, lijst) én de lay-out | na `word-samenvoegen` | 5 lesuren |
 | `powerpoint-quiz/` | **PowerPoint én Excel**: een quizshow met knoppen bouwen, en een scorebord dat rekent | als afsluiter van het trimester | 3 lesuren |
 | `bom-ontmanteling/` | **escaperoom**: zes Excel-dossiers geven een code, en een webpagina met een aflopende klok | als het eens spannend mag zijn | 1 lesuur |
+| `presentatie-toepassingen/` | **één A4**: een presentatie over één onderwerp en drie toepassingen in het bedrijfsleven | als afronding van het trimester | 1 à 2 lesuren |
 | `moordzaak/` | detectivespel met Excel én papieren verhaallijn | hele klas, als spel | 50 min |
 
 ## Welke bundel hoort bij welke
@@ -144,6 +145,11 @@ en `controleer.py` faalt zodra opdracht, startbestand en sleutel uit elkaar lope
   alfabetisch staat, de gezochte melding niet bovenaan, een periode met een
   weekend erin, en een winnende zone die noch de meeste ritten noch de
   zwaarste rit heeft. `controleer.py` bewaakt die vijf eigenschappen.
+- **`presentatie-toepassingen` is geen oefenbundel maar één blad.** Elk
+  groepje krijgt één onderwerp van dit trimester en toont drie toepassingen:
+  twee uit het bedrijfsleven en één uit de eigen lessen, met het eigen
+  bestand op het scherm. Het logboekje op dat blad vullen ze in tijdens de
+  lessen, niet achteraf — anders is die derde toepassing een praatje.
 - **`moordzaak`** is een spel, geen oefening op functies. Het kan op elk moment.
 
 ## Alles opnieuw bouwen
@@ -157,7 +163,7 @@ for d in excel-basis excel-herhaling excel-herhaling-2 excel-uitdaging \
          excel-minecraft-grafieken excel-festival-tekst \
          excel-festival-datums word-samenvoegen \
          word-samenvoegen-opmaak powerpoint-quiz \
-         bom-ontmanteling moordzaak; do
+         bom-ontmanteling presentatie-toepassingen moordzaak; do
   (cd $d && for f in antwoorden.py maak-*.py controleer.py; do
      [ -f "$f" ] && python3 "$f" > /dev/null || true; done && echo "$d ok")
 done
